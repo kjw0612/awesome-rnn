@@ -177,6 +177,7 @@ The project is not actively maintained.
 
 ## Applications
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=kjw0612_awesome-rnn) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ### Natural Language Processing
 
 #### Language Modeling
